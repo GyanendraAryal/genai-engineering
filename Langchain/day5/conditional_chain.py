@@ -48,3 +48,4 @@ branch_chain = RunnableBranch(
 chain = classifer_chain | branch_chain
 result = chain.invoke({"feedback":"This is a terrible phone"})
 print(result)
+chain.get_graph().print_ascii()
